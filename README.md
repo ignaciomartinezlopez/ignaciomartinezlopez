@@ -25,7 +25,7 @@ Built with Claude Code as a coding agent: I define the specs and the architectur
 | **Hibiki** 響 | Live translated subtitles for any audio on your PC, made for Japanese livestreams. Local speech recognition + local LLM or API. | 🟡 Works for JA → ES; adding English and Chinese |
 | [**Cashflow Hub**](https://github.com/ignaciomartinezlopez/cashflow-hub) | Offline-first personal finance PWA: bank statement import, budget, net worth and charts. Encrypted on the device. | 🟡 v0.7 · [screenshots](https://github.com/ignaciomartinezlopez/cashflow-hub) |
 | [**FitLog**](https://github.com/ignaciomartinezlopez/fitlog) | Health hub PWA: log meals by chat or photo with an AI assistant, gym sessions, habits and progress. | 🟡 In progress · [screenshots](https://github.com/ignaciomartinezlopez/fitlog) |
-| **nihongo** | A Japanese course where Claude Code is the teacher: from zero to JLPT N4, with Anki cards. | 🟡 In progress |
+| [**Polyglot Path**](https://github.com/ignaciomartinezlopez/polyglot-path) | A language teacher built on Claude Code that adapts to the learner: Japanese from zero to JLPT N4, with reviews and Anki cards. | 🟡 Japanese working; more languages planned · [screenshots](https://github.com/ignaciomartinezlopez/polyglot-path) |
 
 Source code is private for now. Linked projects have a showcase page with screenshots; the rest are on the way, and this page grows with them.
 
