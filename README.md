@@ -23,12 +23,12 @@ Built with Claude Code as a coding agent: I define the specs and the architectur
 | Project | What it does | Status |
 |---|---|---|
 | **Hibiki** 響 | Live translated subtitles for any audio on your PC, made for Japanese livestreams. Local speech recognition + local LLM or API. | 🟡 Works for JA → ES; adding English and Chinese |
-| **Mi Hub** | Offline-first personal finance PWA: bank statement import, budget, net worth and charts. Encrypted on the device. | 🟡 v0.7; sample-data demo coming |
-| **nacho-hub** | Health hub PWA: log meals by chat or photo with an AI assistant, gym sessions, habits and progress. | 🟡 In progress |
+| [**Cashflow Hub**](https://github.com/ignaciomartinezlopez/cashflow-hub) | Offline-first personal finance PWA: bank statement import, budget, net worth and charts. Encrypted on the device. | 🟡 v0.7 · [screenshots](https://github.com/ignaciomartinezlopez/cashflow-hub) |
+| [**FitLog**](https://github.com/ignaciomartinezlopez/fitlog) | Health hub PWA: log meals by chat or photo with an AI assistant, gym sessions, habits and progress. | 🟡 In progress · [screenshots](https://github.com/ignaciomartinezlopez/fitlog) |
 | **nihongo** | A Japanese course where Claude Code is the teacher: from zero to JLPT N4, with Anki cards. | 🟡 In progress |
 
-Source code is private for now. Showcase pages with screenshots and demos are on the way, and this page grows with them.
+Source code is private for now. Linked projects have a showcase page with screenshots; the rest are on the way, and this page grows with them.
 
 ## Now / Next
-- **Now:** getting Hibiki and a sample-data demo of Mi Hub ready to show.
+- **Now:** getting Hibiki ready to show, with English and Chinese support.
 - **Next:** a football analytics project with open data, and Power BI (PL-300) with the master's.
